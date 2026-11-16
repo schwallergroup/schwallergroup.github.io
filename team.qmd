@@ -184,32 +184,21 @@ document.addEventListener("DOMContentLoaded", function () {
 - Since November 2026
 :::
 :::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
+::: {.callout-note appearance="simple" icon=false}
+![](images/junwu.jpg){.img-fluid .img-round}
+
+## Dr. Junwu Chen
+
+- Since November 2026
+:::
+:::
 :::
 
 # PhD Students
 
 ::: {.grid .column-page}
-::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
-::: {.callout-note appearance="simple" icon=false}
-![](images/junwu.jpg){.img-fluid .img-round}
-
-## Junwu Chen
-
-- Since August 2022
-:::
-:::
-
-<!-- ::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
-::: {.callout-note appearance="simple" icon=false}
-![](images/victor.jpg){.img-fluid .img-round}
-
-## Víctor Sabanza Gil
-
-- Since October 2022
-- Co-supervised by Prof. Jeremy Luterbacher
-:::
-::: -->
-
 ::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
 ::: {.callout-note appearance="simple" icon=false}
 ![](images/paulo-square.jpg){.img-fluid .img-round}
@@ -543,15 +532,12 @@ document.addEventListener("DOMContentLoaded", function () {
 - **Dr. Marta Brucka**, April–September 2024 — Application Scientist at Enantios
 - **Dr. Geemi Wellawatte**, August 2023–August 2024 — now at Lila Sciences; previously Academic Coordinator at FutureHouse
 - **Dr. Stéphane d'Ascoli**, March–October 2023 — Research Scientist at Meta
-
-
-
-
 :::
 
 ## PhD Students
 
 ::: {.bio-justify}
+- **Dr. Junwu Chen**, August 2022–November 2026 — Postdoctoral Researcher at LIAC. Thesis: *Generative Artificial Intelligence for Accelerating Materials Discovery*
 - **Dr. Víctor Sabanza Gil**, October 2022—October 2026 — Founding Scientist at b-12 labs (Y combinator). Thesis: *Synthesis-constrained De Novo Design of Functional Molecules from Abundant Renewable Feedstocks*
 - **Dr. Bojana Ranković**, March 2022–August 2026 — ETH AI Center Postdoctoral Fellow. Thesis: *Language, Likelihood, and the Laboratory: Aligning Language Models with Bayesian Optimization for Experimental Discovery*
 - **Dr. Oliver Schilter**, external PhD with IBM Research, April 2022–June 2025 — Senior AI Engineer at Sphere Energy. Thesis: *Integrating AI across the Discovery Cycle — Advancing Sustainable Chemistry through Digital Methods*
