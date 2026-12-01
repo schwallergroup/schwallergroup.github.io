@@ -447,9 +447,6 @@ document.addEventListener("DOMContentLoaded", function () {
 - From ETH Zürich
 :::
 :::
-
-::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
-::: {.callout-note appearance="simple" icon=false}
 :::
 
 # Interns
