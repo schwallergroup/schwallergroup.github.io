@@ -450,12 +450,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 ::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
 ::: {.callout-note appearance="simple" icon=false}
-## Luca Ruvo
-
-- Since September 2026
-- From Vall d'Hebron Institute of Oncology (VHIO)
-:::
-:::
 :::
 
 # Interns
@@ -552,6 +546,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 ## Visiting PhD Students
 
+- Luca Ruvo From — Vall d'Hebron Institute of Oncology (VHIO)
 - Matthew Hart — University of North Carolina at Chapel Hill
 - Juliette Fenogli — ENS–PSL
 - Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS)
