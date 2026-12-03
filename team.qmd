@@ -433,10 +433,9 @@ document.addEventListener("DOMContentLoaded", function () {
 :::
 :::
 
-<!-- Visiting Postdoctoral Researchers section commented out: currently no one in this category -->
 <!-- # Visiting Postdoctoral Researchers -->
 
-# Visiting PhD Students
+# Visiting PhD Students & Researchers
 
 ::: {.grid .column-page}
 ::: {.g-col-12 .g-col-sm-6 .g-col-md-4}
@@ -444,7 +443,6 @@ document.addEventListener("DOMContentLoaded", function () {
 ## Taddäus Strunden
 
 - Since July 2026
-- From ETH Zürich
 :::
 :::
 :::
@@ -536,12 +534,18 @@ document.addEventListener("DOMContentLoaded", function () {
 - **Dr. Jeff Guo**, September 2022–December 2025 — Research Scientist at Isomorphic Labs. Thesis: *Language-based Sample-efficient and Synthesizable Molecular Generative Design*
 :::
 
+<!-- ## Research Engineers
+
+::: {.bio-justify}
+- Jeremy Goumaz, October 2024-December 2026
+::: -->
+
 ## Visiting Postdoctoral Researchers
 
 - Dr. Maarten R. Dobbelaere — Ghent University, before joining LIAC as a postdoc
 - Dr. Adem R. N. Aouichaoui — Technical University of Denmark (DTU)
 
-## Visiting PhD Students
+## Visiting PhD Students & Researchers
 
 - Luca Ruvo From — Vall d'Hebron Institute of Oncology (VHIO)
 - Matthew Hart — University of North Carolina at Chapel Hill
@@ -552,6 +556,8 @@ document.addEventListener("DOMContentLoaded", function () {
 - Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ)
 - Nicholas Runcie — University of Oxford
 - Ryo Kuroki — Asahi Kasei
+
+
 
 ## Master's Theses
 
